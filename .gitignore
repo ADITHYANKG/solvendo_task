@@ -1,0 +1,15 @@
+# Solvendo's own data, checkers and problem PDF (not mine to publish)
+solvendo-problem-a/
+solvendo-problem-b/
+*.pdf
+
+# Raw session logs go in the emailed zip only (they contain personal details)
+prompt_history_raw/
+*.zip
+
+# Python / editor junk
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+.idea/

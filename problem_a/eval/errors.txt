@@ -1,0 +1,114 @@
+FN p=0.24 | 'yashodhan brothers foods ltd.' [LTD] jur=JP city= y=None d=[] ref=92671672 addr= || 'yashodhan bors. foods ltd.' [LTD] jur=JP city=tok y=1959 d=[(1959, 2, 2)] ref= addr=
+FN p=blocked | 'Eriesh & Co Solutions FZE' [FZE] jur=AE city=dub y=None d=[] ref= addr= || 'Ulmura Fisheries Fze' [FZE] jur=AE city=dub y=1989 d=[(1989, 12, 28)] ref= addr=120 works dubai
+FN p=blocked | 'Lintel Logistics Ltda' [LTDA] jur=BR city=sao y=None d=[] ref=97350423 addr= || 'Lintel Imports Infrastructure Ltda' [LTDA] jur=BR city= y=1981 d=[] ref= addr=
+FN p=blocked | 'Faluna Brothers Electronics NV' [NV] jur=NL city=utr y=1959 d=[] ref= addr= || 'Ember & Co Capital N.V.' [NV] jur=NL city=utr y=1959 d=[(1959, 6, 24)] ref= addr=92 works utrecht
+FP p=0.94 | 'Hirayx Steel LTD' [LTD] jur=GB city=bir y=1999 d=[(1999, 1, 9)] ref= addr=311 works birmingham || 'HIRAYX STEEL LIMITED' [LTD] jur= city= y=None d=[] ref=43040088 addr=
+FN p=blocked | 'Northgate Enterprises KK' [KK] jur=JP city=tok y=None d=[] ref= addr= || 'Northgate Enterprises Kabushik Kaisha' [] jur=JP city=tok y=None d=[] ref= addr=208 works tokyo
+FP p=0.44 | 'Yarrow Allied Marine Pte Ltd' [PTELTD] jur=SG city=sin y=1970 d=[(1970, 12, 24)] ref= addr= || 'Kritiwan and Sons Minerals Pte. Ltd.' [PTELTD] jur=SG city=sin y=1970 d=[(1970, 12, 24)] ref= addr=88 trade centre singapore
+FN p=blocked | 'BHARITH TRADING LTDA' [LTDA] jur=BR city=sao y=1970 d=[(1970, 1, 12)] ref= addr= || 'Solyer Brothers Motors Ltda' [LTDA] jur=BR city=sao y=None d=[] ref= addr=
+FP p=0.34 | 'Noresh & Co Agro F.Z.E.' [FZE] jur=AE city=dub y=None d=[] ref=87437103 addr= || 'Noresh and Co Agro Fze' [FZE] jur= city=lon y=None d=[] ref= addr=
+FN p=blocked | 'Dhanoda Exports Bearings Ltda' [LTDA] jur=BR city= y=1975 d=[(1975, 2, 9)] ref= addr= || 'Quinust Ceramics Ltda' [LTDA] jur=BR city=sao y=None d=[] ref= addr=
+FN p=blocked | 'FALIND EXPORTS GLASS LLC' [LLC] jur=US city= y=1995 d=[] ref=53289549 addr= || 'Dhanith International Pharma LLC' [LLC] jur=US city=hou y=None d=[] ref= addr=378 commerce house houston
+FN p=0.04 | 'Maplecroft Alloys Pte Limited' [PTELTD] jur=SG city=sin y=2021 d=[] ref= addr=299 tower singapore || 'Stonebridge & Co Shipping Pte Limited' [PTELTD] jur= city=sin y=None d=[] ref= addr=299 tower singapore
+FP p=0.33 | 'Bharika Cement LLC' [LLC] jur=NL city=utr y=2006 d=[(2006, 8, 15)] ref=25204917 addr=151 industrial estate utrecht || 'Bharika Cement L.L.C.' [LLC] jur=US city= y=None d=[] ref= addr=
+FN p=blocked | '' [] jur=BR city= y=None d=[] ref= addr= || 'Bharan & Sons Steel Ltda' [LTDA] jur=BR city=bel y=None d=[] ref= addr=336 tower belo horizonte
+FN p=blocked | 'Arura  Imports Finance Private Limited' [PVTLTD] jur=IN city=ben y=2015 d=[(2015, 8, 18)] ref= addr=106 export promotion zone bengaluru || 'Shantavi Solutions Pvt. Ltd.' [PVTLTD] jur=IN city=ben y=2015 d=[] ref= addr=
+FN p=blocked | 'dhanesh global granite llc' [LLC] jur=US city=den y=None d=[] ref=42043577 addr= || 'Quinind Global Fasteners LLC' [LLC] jur=US city=den y=2008 d=[] ref= addr=208 tower denver
+FN p=blocked | 'Yashard Group Minerals KK' [KK] jur=JP city=fuk y=1967 d=[] ref=72799891 addr= || 'Chiteen United Resins KK' [KK] jur=JP city= y=None d=[] ref= addr=
+FN p=blocked | 'Pinnacle Rubber Aktiengesellschaft' [AG] jur=US city=atl y=None d=[] ref=59608198 addr= || 'Summit Overseas Steel AG' [AG] jur=US city=atl y=None d=[] ref= addr=
+FN p=blocked | 'Yashwan National Shipping Pte Ltd' [PTELTD] jur=SG city=sin y=None d=[] ref= addr=205 export promotion zone singapore || 'Maran Enterprises PTE. LTD.' [PTELTD] jur=SG city=sin y=2003 d=[(2003, 7, 28)] ref= addr=
+FN p=blocked | 'Falara Alloys K' [] jur=JP city=fuk y=2019 d=[(2019, 2, 3)] ref= addr=86 phase ii fukuoka || 'Falara Alloys Kabushiki Kaisha' [KK] jur=JP city=fuk y=None d=[] ref= addr=
+FN p=blocked | 'Lakshmi Exports Pharmaceuticals SARL' [SARL] jur= city=lil y=None d=[] ref= addr=96 phase ii lille || 'Lorard Group Pigments SARL' [SARL] jur= city= y=1987 d=[(1987, 3, 10)] ref= addr=
+FN p=0.21 | 'KRITIITH GLOBAL ENGINEERING PRIVATE LIMITED' [PVTLTD] jur=IN city=ahm y=None d=[] ref=54869610 addr=201 tower ahmedabad || 'Yasheen  and Co Seeds Private Limited' [PVTLTD] jur= city=ahm y=2019 d=[(2019, 5, 6)] ref=54869610 addr=
+FN p=blocked | 'Fulcrum Allied Holdings SA' [SA] jur=FR city=tou y=1973 d=[(1973, 5, 25)] ref=28672467 addr= || 'Pelzon Allied Cables S.A.' [SA] jur=FR city=tou y=None d=[] ref= addr=
+FN p=blocked | 'Shantuna United Forgings Ltd.' [LTD] jur= city=edi y=1954 d=[(1954, 8, 15)] ref=81859552 addr= || 'Bharara National Industries Ltd.' [LTD] jur=GB city=edi y=None d=[] ref= addr=
+FP p=0.70 | 'Galara Imports Paper gmbh' [GMBH] jur=DE city= y=1963 d=[(1963, 10, 20)] ref= addr= || 'Galara Imports Paper G.m.b.H.' [GMBH] jur=DE city=ham y=1965 d=[(1965, 4, 6)] ref= addr=313 commerce house hamburg
+FN p=blocked | 'Nimbus Polymers Pte. Ltd.' [PTELTD] jur=SG city= y=None d=[] ref=25820203 addr= || 'Bhaross Imports Marine Pte. Ltd.' [PTELTD] jur=SG city=sin y=2023 d=[(2023, 9, 11)] ref= addr=271 chambers singapore
+FN p=blocked | 'Chitzon Allied Agro SARL' [SARL] jur= city=nan y=1990 d=[] ref= addr= || 'Yorzon Intl. Infrastructure SARL' [SARL] jur=FR city=nan y=None d=[] ref= addr=
+FP p=0.34 | 'Belust Imports Fasteners SA' [SA] jur= city=ben y=1969 d=[(1969, 6, 11)] ref= addr= || 'Belust Imports Fasteners SA' [SA] jur=FR city=lil y=None d=[] ref= addr=35 chambers lille
+FN p=0.20 | 'Belust Imports Fasteners SA' [SA] jur= city=ben y=1969 d=[(1969, 6, 11)] ref= addr= || 'Bharith O/S Seeds S.A.' [SA] jur=IN city=ben y=1969 d=[(1969, 6, 11)] ref= addr=286 chambers bengaluru
+FN p=0.08 | 'Chitust Group Glass LLC' [LLC] jur=US city=new y=None d=[] ref= addr=234 tower new york || 'Pinnacle Global Logistics LLC.' [LLC] jur=US city=new y=1979 d=[(1979, 9, 15)] ref= addr=234 tower new york
+FN p=0.09 | 'Shantara Global Minerals Plc' [PLC] jur=GB city= y=1985 d=[(1985, 7, 26)] ref= addr= || 'Shantraa Global Minerals Plc' [PLC] jur=GB city=lon y=None d=[] ref=58897196 addr=
+FN p=0.55 | 'Maplecroft Imports Cement Limited' [LTD] jur=GB city=edi y=2020 d=[] ref= addr= || 'Maplecroft Impo' [] jur=GB city=edi y=None d=[] ref= addr=384 chambers edinburgh
+FP p=0.42 | 'Coryer United Pigments Corporation' [CORP] jur=US city=sea y=1982 d=[(1982, 2, 12)] ref= addr= || 'Yashorn & Sons Alloys Corporation' [CORP] jur=US city=sea y=1982 d=[(1982, 2, 12)] ref=12692227 addr=289 trade centre seattle
+FN p=blocked | 'Quinoss Intl. Pigments SA' [SA] jur=BR city=cur y=None d=[] ref= addr= || 'Ithan Global Seeds SA' [SA] jur=BR city= y=None d=[] ref= addr=
+FN p=blocked | 'Erizon and Sons Alloys KK' [KK] jur= city= y=1964 d=[(1964, 6, 19)] ref= addr= || 'Toravi United Solutions KK' [KK] jur=JP city=tok y=None d=[] ref= addr=
+FN p=blocked | 'Joross Global Fisheries Limited' [LTD] jur=GB city=bir y=1962 d=[(1962, 10, 7)] ref= addr= || '' [] jur=GB city=bir y=1962 d=[] ref= addr=148 compound birmingham
+FN p=0.17 | 'Orvara Exports Fasteners Pte Ltd' [PTELTD] jur=SG city=sin y=2008 d=[(2008, 6, 26)] ref= addr= || 'Draoss and Sons Shipping Pte. Ltd.' [PTELTD] jur=SG city= y=2008 d=[(2008, 6, 26)] ref= addr=
+FN p=blocked | 'Torzon Exports Fisheries N.V.' [NV] jur=NL city= y=None d=[] ref= addr= || 'Mortise Group Agro N.V.' [NV] jur=NL city=utr y=1987 d=[] ref= addr=
+FN p=0.15 | 'Galan Group Industries N.V.' [NV] jur=NL city=rot y=1969 d=[(1969, 1, 20)] ref= addr= || 'Beloss Exports Metals N.V.' [NV] jur=NL city= y=1969 d=[(1969, 1, 20)] ref= addr=
+FN p=blocked | 'Ithoss Overseas Cement PTE LTD' [PTELTD] jur=SG city=sin y=None d=[] ref= addr=136 chambers singapore || 'Bharwan Group Metals Pte Ltd' [PTELTD] jur=SG city=sin y=2023 d=[(2023, 8, 11)] ref= addr=
+FN p=blocked | 'lintel & co holdings n.v.' [NV] jur=NL city=ams y=2009 d=[] ref=32289552 addr= || 'Noryer Overseas Trading N.V.' [NV] jur=NL city=ams y=None d=[] ref= addr=
+FP p=0.48 | 'Vikryer Overseas' [] jur=SG city= y=None d=[] ref= addr= || 'Vikryer Overseas Metals Pte Ltd' [PTELTD] jur=SG city=sin y=None d=[] ref=19931939 addr=
+FN p=0.19 | 'Yashoda and Sons Polymers Pte. Ltd.' [PTELTD] jur=SG city=sin y=1978 d=[(1978, 7, 9)] ref= addr= || 'Galura & Co Resins Pte. Ltd.' [PTELTD] jur=SG city= y=1978 d=[(1978, 7, 9)] ref=42606701 addr=
+FP p=0.32 | 'NIRAYER AND SONS FOODS PTE LTD' [PTELTD] jur=SG city=sin y=1957 d=[(1957, 2, 17)] ref= addr=110 works singapore || 'Corara Foods Pte Limited' [PTELTD] jur=SG city=sin y=None d=[] ref= addr=110 works singapore
+FN p=blocked | 'Arell  vOerseas Minerals LLC' [LLC] jur=AE city=abu y=None d=[] ref= addr=98 industrial estate abu dhabi || '' [] jur=AE city=abu y=2014 d=[(2014, 8, 16)] ref= addr=
+FN p=blocked | 'Draust Granite FZE' [FZE] jur=AE city=abu y=None d=[] ref= addr= || 'YASHARD BROTHERS TECHNOLOGIES FZE' [FZE] jur=AE city= y=1966 d=[(1966, 8, 25)] ref=49285029 addr=
+FN p=blocked | 'Sanjivani Overseas Fasteners SA' [SA] jur=FR city=par y=1977 d=[] ref= addr= || 'Northgate United Alloys SA' [SA] jur=FR city=par y=1977 d=[(1977, 12, 18)] ref= addr=23 works paris
+FN p=blocked | 'HIRAODA EXPORTS POLYMERS G.M.B.H.' [GMBH] jur=DE city=kol y=None d=[] ref= addr= || 'Kaloda Overseas Electronics GmbH' [GMBH] jur=DE city=kol y=None d=[] ref= addr=
+FN p=blocked | 'Newel Impotrs Foods Ltda' [LTDA] jur= city=cur y=None d=[] ref= addr= || 'NEWEL IMORTS FOODS LTDA' [LTDA] jur=BR city=cur y=None d=[] ref= addr=169 business park curitiba
+FN p=blocked | 'Ulmuna Group Alloys Pte. Ltd.' [PTELTD] jur=SG city=sin y=2005 d=[(2005, 3, 5)] ref= addr=230 export promotion zone singapore || 'Dhanavi Imporst Castings Pte. Ltd.' [PTELTD] jur=SG city=sin y=2005 d=[] ref= addr=
+FN p=blocked | 'Fennel Overseas Holdings Private Limited' [PVTLTD] jur=IN city=hyd y=1988 d=[] ref=55995057 addr= || 'Zenith  Resins Private Limited' [PVTLTD] jur=IN city=hyd y=None d=[] ref= addr=
+FP p=0.44 | 'Solara International Foods Pte Ltd' [PTELTD] jur=SG city=sin y=2003 d=[(2003, 6, 8)] ref=27451474 addr= || 'Solara International Power PTE. LTD.' [PTELTD] jur=SG city=sin y=None d=[] ref= addr=318 industrial estate singapore
+FN p=blocked | 'Draan Imports Castings LLC' [LLC] jur=US city=sea y=None d=[] ref= addr=71 chambers seattle || 'Kalwan & Sons Capital LLC' [LLC] jur=US city=sea y=1954 d=[(1954, 1, 4)] ref= addr=
+FP p=0.97 | 'praszon  group alloys sa' [SA] jur=BR city= y=2004 d=[] ref= addr= || 'PRASZON GROUP ALLOYS S.A' [SA] jur=BR city= y=None d=[] ref= addr=
+FN p=0.08 | 'Ulmuna Imports Finance Pte .Ltd.' [PTELTD] jur=SG city=sin y=None d=[] ref= addr=100 commerce house singapore || 'Tessera  Glass Pte. Ltd.' [PTELTD] jur=SG city=sin y=1958 d=[(1958, 4, 16)] ref= addr=100 commerce house singapore
+FN p=blocked | 'Galara and Co Timber Pte Ltd' [PTELTD] jur=SG city=sin y=2013 d=[(2013, 6, 21)] ref= addr= || 'Quoin International Timber Pte Limited' [PTELTD] jur=SG city=sin y=None d=[] ref= addr=173 export promotion zone singapore
+FN p=blocked | 'Varwan Exports Seeds B.V.' [BV] jur=NL city=rot y=2012 d=[(2012, 5, 25)] ref= addr=365 industrial estate rotterdam || 'Vasant Allied Agro B.V' [BV] jur= city=rot y=None d=[] ref= addr=
+FN p=0.19 | 'Praszon National Cheem. Corporation' [CORP] jur=US city=chi y=None d=[] ref= addr=51 compound chicago || 'Praszon National Chemicals Corporation' [CORP] jur=US city= y=None d=[] ref= addr=
+FN p=0.42 | 'Crescent Finance SARL' [SARL] jur=FR city=lyo y=2013 d=[(2013, 5, 27)] ref= addr= || 'YORZON GROUP ENGINEERING SARL' [SARL] jur=FR city=lyo y=2013 d=[(2013, 5, 27)] ref= addr=
+FN p=blocked | 'Xanzon Metals KK' [KK] jur=JP city=tok y=None d=[] ref=69696129 addr= || 'Harbour Imports Agro K.K.' [KK] jur=JP city=tok y=1995 d=[(1995, 2, 16)] ref= addr=283 works tokyo
+FN p=0.15 | 'Silverline and Co Shipping FZE' [FZE] jur=AE city= y=1999 d=[(1999, 9, 17)] ref=24080541 addr= || 'Raveen Imports Engg. FZE' [FZE] jur=AE city=abu y=1999 d=[(1999, 9, 17)] ref= addr=
+FP p=0.94 | 'Oriel Imports Fasteners Pte Ltd' [PTELTD] jur= city= y=2013 d=[] ref= addr= || 'Oriel Imports Fasteners Pte Ltd' [PTELTD] jur=SG city=sin y=None d=[] ref=53146292 addr=
+FN p=blocked | 'BHAROSS GLOBAL TECHNOLOGIES S.A' [SA] jur= city= y=1978 d=[(1978, 10, 25)] ref= addr= || 'Peregrine Allied Pigments SA' [SA] jur=BR city=rio y=1978 d=[(1978, 10, 25)] ref=24554278 addr=257 compound rio de janeiro
+FN p=blocked | 'Varuna Brothers Power PLC' [PLC] jur=GB city= y=1977 d=[(1977, 4, 22)] ref= addr= || 'Varan Group Holdings PLC' [PLC] jur=GB city=bir y=None d=[] ref=45456457 addr=
+FN p=blocked | 'Quarry  United Infrastructure LLC' [LLC] jur=US city=bos y=1997 d=[(1997, 6, 26)] ref= addr=380 chambers boston || 'Ravard O/S Timber LLC' [LLC] jur=US city=bos y=None d=[] ref= addr=
+FN p=blocked | 'Yorika & Co Steel N.V.' [NV] jur=NL city=utr y=None d=[] ref=64910708 addr=386 compound utrecht || 'Northgate National Seeds N.V.' [NV] jur=NL city=utr y=None d=[] ref= addr=
+FN p=blocked | 'Yorika Cables LLC' [LLC] jur=US city= y=1975 d=[(1975, 8, 10)] ref= addr= || 'Varwan Global Granite LLC' [LLC] jur=US city= y=1975 d=[] ref=70362174 addr=
+FP p=0.43 | 'VARIKA INTERNATIONAL METALS PTE LTD' [PTELTD] jur=SG city=sin y=None d=[] ref= addr=47 commerce house singapore || 'VARIKA INTERNATIONAL PAPER PTE LTD' [PTELTD] jur=SG city=sin y=1969 d=[(1969, 8, 14)] ref=62085361 addr=
+FP p=0.31 | 'Ulmesh Seeds SARL' [SARL] jur=FR city= y=1958 d=[(1958, 12, 3)] ref=29679766 addr= || 'Ulmesh Seeds SARL' [SARL] jur=US city=chi y=None d=[] ref= addr=
+FN p=blocked | 'Lakshmi Industries Pte. Ltd.' [PTELTD] jur= city=sin y=None d=[] ref= addr= || 'Lakshmi nds Pte Ltd' [PTELTD] jur=SG city=sin y=None d=[] ref=50146865 addr=
+FN p=blocked | 'Peleen  International Fisheries Pvt Ltd' [PVTLTD] jur=IN city=ind y=1991 d=[(1991, 9, 19)] ref= addr= || 'Lorith & Co Capital Private Limited' [PVTLTD] jur=IN city= y=None d=[] ref= addr=
+FP p=0.59 | 'Loresh  Textiles KK' [KK] jur=JP city=osa y=None d=[] ref= addr=277 tower osaka || 'LORESH UNITED TEXTILES KABUSHIKI KAISHA' [KK] jur=JP city=osa y=2024 d=[(2024, 2, 19)] ref= addr=
+FN p=blocked | 'Rudhyx Brothers Logistics N.V.' [NV] jur=NL city=ein y=1976 d=[(1976, 1, 6)] ref= addr=59 chambers eindhoven || 'Corvid Imports Chemicals N.V.' [NV] jur=NL city=ein y=None d=[] ref= addr=
+FN p=blocked | 'Wenzon United Pharmaceuticals Inc' [INC] jur=US city= y=2011 d=[] ref=33131582 addr= || 'Wenzon United Phrama INC' [INC] jur=US city=chi y=None d=[] ref= addr=298 trade centre chicago
+FN p=blocked | 'Falll International Adhesives CO LTD' [COLTD] jur=JP city=yok y=1977 d=[(1977, 6, 11)] ref= addr= || 'Falell International Adhesives CO LTD' [COLTD] jur=JP city=yok y=None d=[] ref= addr=
+FP p=0.97 | 'Joross International Bearings Limited' [LTD] jur=GB city=man y=1968 d=[] ref= addr= || 'Joross Intl. Bearings Ltd.' [LTD] jur=GB city= y=None d=[] ref=76730613 addr=
+FN p=0.16 | 'Yarrow Imports Packaging S.A.' [SA] jur=BR city=cur y=None d=[] ref= addr=260 chambers curitiba || 'Yarrwo  Imports Packaging SA' [SA] jur=BR city= y=1986 d=[(1986, 10, 12)] ref= addr=
+FN p=0.08 | 'Falust National Timber LLC.' [LLC] jur=US city=den y=None d=[] ref= addr=30 tower denver || 'Coryx Exports Systems LLC' [LLC] jur=US city=den y=1979 d=[(1979, 8, 11)] ref= addr=30 tower denver
+FN p=blocked | 'Joross Exports Seeds Limited' [LTD] jur=GB city=gla y=1966 d=[(1966, 6, 9)] ref=62891626 addr= || 'Clearwater Imports Forgings Limited' [LTD] jur= city= y=1966 d=[(1966, 6, 9)] ref= addr=
+FN p=0.09 | 'Gerenfield Global Metals LLC' [LLC] jur=AE city=sha y=1959 d=[] ref= addr= || 'Greenfield Global Metals L.L.C.' [LLC] jur=AE city= y=None d=[] ref= addr=
+FP p=0.74 | 'Oriel  Imports Bearings KK' [KK] jur=JP city=tok y=1959 d=[(1959, 11, 16)] ref= addr=87 works tokyo || 'NIRAYER O/S BEARINGS K.K.' [KK] jur=JP city=tok y=1959 d=[(1959, 11, 16)] ref=26523913 addr=
+FN p=blocked | 'RAVZON ENGINEERING FZE' [FZE] jur=AE city=dub y=None d=[] ref=84549435 addr= || 'Helios Exorts Engg FZE' [FZE] jur=AE city=dub y=2016 d=[(2016, 3, 9)] ref= addr=
+FN p=blocked | 'RAVITH CHEMICALS LLC' [LLC] jur=US city=chi y=2018 d=[] ref= addr= || 'Bharan Allied Pigments LLC' [LLC] jur=US city=chi y=None d=[] ref= addr=
+FN p=blocked | 'Coryx Group Technologies FZE' [FZE] jur= city=abu y=2014 d=[] ref= addr=170 business park abu dhabi || 'Peregrine United Power FZE' [FZE] jur=AE city= y=2014 d=[(2014, 4, 11)] ref= addr=
+FN p=blocked | 'Prasan and Sons Castings Ltda.' [LTDA] jur=BR city=sao y=1961 d=[(1961, 6, 8)] ref= addr= || 'Borealis National Engg Ltda' [LTDA] jur=BR city=sao y=None d=[] ref= addr=
+FN p=blocked | 'Shantoda Power Ltda.' [LTDA] jur=BR city=sao y=1987 d=[(1987, 6, 9)] ref= addr= || 'Shantoda PowerL TDA' [] jur=BR city=sao y=1987 d=[] ref= addr=239 industrial estate sao paulo
+FN p=blocked | 'Eriorn International Packaging KK' [KK] jur=JP city=fuk y=2000 d=[] ref= addr= || 'wenzon international chemicals kk' [KK] jur=JP city=fuk y=2000 d=[(2000, 6, 1)] ref=73215433 addr=
+FN p=0.18 | 'Aravind Imports Adhesives PTE LTD' [PTELTD] jur= city=sin y=1977 d=[(1977, 3, 27)] ref= addr=380 chambers singapore || 'Aravind Import Adhesives Pte Ltd' [PTELTD] jur=SG city= y=None d=[] ref= addr=
+FN p=blocked | 'Coryx Resins LLC' [LLC] jur=US city=bos y=2017 d=[(2017, 9, 3)] ref=38604462 addr=102 export promotion zone boston || 'Aruna Allied Castings LLC' [LLC] jur= city=bos y=None d=[] ref= addr=
+FP p=0.41 | 'Rafter Exports Resins Ltda' [LTDA] jur=BR city=sao y=1987 d=[(1987, 2, 2)] ref= addr= || 'Chitzon Finance Ltda' [LTDA] jur=BR city=sao y=1987 d=[(1987, 2, 2)] ref= addr=
+FP p=0.43 | 'Verdant Allied Finance B.V.' [BV] jur=NL city=ein y=1963 d=[(1963, 2, 9)] ref= addr= || 'Loross National Infrastructure B.V.' [BV] jur=NL city=ein y=1963 d=[(1963, 2, 9)] ref= addr=361 chambers eindhoven
+FN p=blocked | 'Dhanard Exports Textiles SA' [SA] jur=BR city= y=1983 d=[] ref= addr= || 'Maplecroft Bearings SA' [SA] jur=BR city=cur y=1983 d=[(1983, 2, 11)] ref=70207258 addr=
+FN p=blocked | 'Dhanan Intl. Glass SA' [SA] jur= city=bel y=1963 d=[(1963, 4, 10)] ref=78827520 addr= || 'Shantyer United Trading SA' [SA] jur=BR city=bel y=None d=[] ref= addr=227 business park belo horizonte
+FN p=blocked | 'Devaraj and Sons Cement SA' [SA] jur=BR city=sao y=None d=[] ref= addr= || 'Torika National Steel SA' [SA] jur=BR city=sao y=None d=[] ref=78371285 addr=200 commerce house sao paulo
+FP p=0.97 | 'Pelell Intl. Fasteners INC' [INC] jur=SG city= y=2016 d=[(2016, 4, 9)] ref= addr= || 'Pelell International Fasteners Inc' [INC] jur=SG city= y=None d=[] ref= addr=
+FN p=blocked | '' [] jur=DE city=ber y=2016 d=[(2016, 9, 9)] ref= addr=238 commerce house berlin || 'hiraell & co granite gmbh' [GMBH] jur=DE city=ber y=None d=[] ref= addr=
+FP p=0.43 | 'Harsha Overseas Forgings SARL' [SARL] jur=FR city= y=None d=[] ref= addr= || 'Harsha Overse' [] jur=FR city=mar y=None d=[] ref=31309427 addr=375 export promotion zone marseille
+FP p=0.32 | 'Harsha Overseas Forgings SARL' [SARL] jur=FR city= y=None d=[] ref= addr= || 'HARSHA O/S FORGINGS SARL' [SARL] jur=DE city=mun y=None d=[] ref= addr=
+FP p=0.60 | 'Rudhyx  National Alloys SA' [SA] jur=BR city=sao y=None d=[] ref= addr= || 'Rudhyx Intl. Alloys SA' [SA] jur=BR city=sao y=1966 d=[(1966, 4, 17)] ref= addr=
+FP p=0.62 | 'FALOSS CAPITAL S.A' [SA] jur=BR city=bel y=None d=[] ref= addr= || 'Faloss Imports Capital SA' [SA] jur=BR city=bel y=2000 d=[(2000, 3, 6)] ref= addr=
+FN p=0.30 | 'ignis & co tech sarl' [SARL] jur=US city= y=1998 d=[(1998, 3, 9)] ref= addr= || 'Ingis & Co Tech S.A.R.L.' [SARL] jur=US city=atl y=1998 d=[] ref=59608942 addr=
+FN p=blocked | 'Bharara & Sons Glass L.L.C.' [LLC] jur=AE city=dub y=1977 d=[] ref= addr= || 'XANOSS UNITED CAPITAL LLC.' [LLC] jur=AE city=dub y=1977 d=[(1977, 6, 19)] ref=19797850 addr=
+FN p=blocked | '' [] jur=GB city= y=1966 d=[(1966, 6, 1)] ref=63808087 addr= || 'LORIND EXPORTS MOTORS LIMITED' [LTD] jur=GB city=bri y=None d=[] ref= addr=271 export promotion zone bristol
+FN p=0.10 | 'Galorn National Systems Limited' [LTD] jur=GB city=she y=2005 d=[(2005, 10, 3)] ref= addr=59 trade centre sheffield || 'Hiraara United Paper Limited' [LTD] jur=GB city=she y=None d=[] ref=46857894 addr=59 trade centre sheffield
+FP p=0.50 | 'Hiraind Allied Seeds Pte Limited' [PTELTD] jur=SG city=sin y=None d=[] ref= addr=44 export promotion zone singapore || 'Hiraind Allied Glass PTE. LTD.' [PTELTD] jur=SG city=sin y=1969 d=[(1969, 2, 4)] ref=97084837 addr=
+FN p=blocked | 'Lumen Global Agro Private Limited' [PVTLTD] jur=IN city=ahm y=1974 d=[(1974, 3, 17)] ref= addr= || 'Prasan Group Motors Private Limited' [PVTLTD] jur=IN city=ahm y=None d=[] ref=60774643 addr=356 tower ahmedabad
+FN p=blocked | 'Coresh Fisheries Inc' [INC] jur=US city=sea y=1970 d=[] ref= addr=239 works seattle || 'CORESH FISHERIESI NC' [] jur=US city=sea y=1970 d=[(1970, 2, 7)] ref= addr=
+FN p=blocked | 'Faluna Allied Rubber Limited' [LTD] jur=IN city=che y=1966 d=[(1966, 1, 4)] ref=10497075 addr= || 'Blackwater Engineering Limited' [LTD] jur=IN city=che y=None d=[] ref= addr=178 works chennai
+FN p=blocked | 'ITHWAN EGNINEERING LTDA.' [LTDA] jur=BR city=rio y=1981 d=[(1981, 4, 15)] ref= addr=285 works rio de janeiro || 'Ithwan Engineering Ltda' [LTDA] jur=BR city=rio y=None d=[] ref= addr=
+FN p=blocked | 'Draoss Overseas Technologies PLC' [PLC] jur=GB city=bri y=None d=[] ref= addr= || 'Kritiith Overseas Alloys plc' [PLC] jur=GB city=bri y=1973 d=[(1973, 3, 18)] ref=73961026 addr=
+FN p=0.25 | 'Prasan Exports Infrastrucutre LLC' [LLC] jur=AE city= y=2020 d=[(2020, 3, 13)] ref=44878338 addr= || 'Prasan Exports Infrastructure LLC' [LLC] jur= city=abu y=None d=[] ref= addr=100 phase ii abu dhabi
+FN p=blocked | 'Bharan Granite Private Limited' [PVTLTD] jur= city=hyd y=2006 d=[] ref= addr= || 'Quineen United Elec. Private Limited' [PVTLTD] jur=IN city=hyd y=2006 d=[(2006, 6, 20)] ref= addr=
+FN p=blocked | 'Itheen & Co Textiles SARL' [SARL] jur=FR city=mar y=None d=[] ref= addr= || 'GOKUL BROTHERS CABLES SARL' [SARL] jur=FR city=mar y=None d=[] ref= addr=
+FP p=0.36 | 'Orvell Imports Pigments Pte Ltd' [PTELTD] jur=SG city=sin y=None d=[] ref= addr= || 'Orvell Exports Pigments Pte Ltd' [PTELTD] jur=SG city= y=1955 d=[(1955, 10, 13)] ref= addr=
